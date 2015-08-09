@@ -1,0 +1,1 @@
+- [Steam API](https://developer.valvesoftware.com/wiki/Steam_Web_API) : 사용자 구매 내역, 최근 플레이 게임 등을 알 수 있음
